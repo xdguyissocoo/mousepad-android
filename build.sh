@@ -2,7 +2,10 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-MODE="${1:-full}"
+APP_NAME="MousePad"
+APP_SHORT="MousePad"
+
+MODE="${1:-lite}"
 ANDROID_JAR="/data/user/0/ai.antigem/files/usr/tmp/android-33.jar"
 AAPT2="/data/user/0/ai.antigem/files/usr/bin/aapt2"
 JAVAC="/data/user/0/ai.antigem/files/usr/bin/javac"
@@ -29,7 +32,7 @@ if [ "$MODE" = "lite" ]; then
   KS_PASS="linkctrl2026lite"
   KEY_PASS="linkctrl2026lite"
   KEY_ALIAS=linkctrl
-  OUT="$BUILD/LINKCTRL-Lite.apk"
+  OUT="$BUILD/${APP_NAME}-Lite.apk"
   echo "==> Mode: LITE (phone -> PC only)"
 else
   cp -r app/src/main/res "$BUILD/res"
@@ -39,7 +42,7 @@ else
   KS_PASS="linkctrl2026"
   KEY_PASS="linkctrl2026"
   KEY_ALIAS=linkctrl
-  OUT="$BUILD/LINKCTRL.apk"
+  OUT="$BUILD/${APP_NAME}.apk"
   echo "==> Mode: FULL (both directions)"
 fi
 
@@ -63,21 +66,21 @@ find "$BUILD/classes" -name "*.class" > "$BUILD/classes.txt"
 
 echo "==> Package APK"
 cd "$BUILD/apk"
-cp base.apk linkctrl-unaligned.apk
-zip -q -u linkctrl-unaligned.apk classes.dex
+cp base.apk ${APP_NAME}-unaligned.apk
+zip -q -u ${APP_NAME}-unaligned.apk classes.dex
 cd ../..
 
 if [ -x "$ZIPALIGN" ]; then
   echo "==> Zipalign"
-  "$ZIPALIGN" -f 4 "$BUILD/apk/linkctrl-unaligned.apk" "$BUILD/apk/linkctrl-unsigned.apk"
+  "$ZIPALIGN" -f 4 "$BUILD/apk/${APP_NAME}-unaligned.apk" "$BUILD/apk/${APP_NAME}-unsigned.apk"
 else
-  cp "$BUILD/apk/linkctrl-unaligned.apk" "$BUILD/apk/linkctrl-unsigned.apk"
+  cp "$BUILD/apk/${APP_NAME}-unaligned.apk" "$BUILD/apk/${APP_NAME}-unsigned.apk"
 fi
 
 echo "==> Sign"
 SIGN_ARGS=(sign --ks "$KEYSTORE" --ks-pass "pass:$KS_PASS" --key-pass "pass:$KEY_PASS")
 if [ -n "$KEY_ALIAS" ]; then SIGN_ARGS+=(--ks-key-alias "$KEY_ALIAS"); fi
-"$APKSIGNER" "${SIGN_ARGS[@]}" --out "$OUT" "$BUILD/apk/linkctrl-unsigned.apk"
+"$APKSIGNER" "${SIGN_ARGS[@]}" --out "$OUT" "$BUILD/apk/${APP_NAME}-unsigned.apk"
 
 echo "==> Done"
 ls -lh "$OUT"

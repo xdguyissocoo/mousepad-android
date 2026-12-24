@@ -2,7 +2,7 @@
 
 ## Android APK
 - `build.sh` - Build script (lite mode, no accessibility service)
-- `LINKCTRL-Lite.apk` - Mouse pad app (53KB)
+- `MousePad-Lite.apk` - Mouse pad app (53KB)
 
 ## Linux Host Server
 - `linux/src/mousepad-server.c` - C server that handles TCP/UDP protocol
