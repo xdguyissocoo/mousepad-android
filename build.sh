@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 APP_NAME="MousePad"
 APP_SHORT="MousePad"
 
-MODE="${1:-lite}"
+MODE="lite"
 ANDROID_JAR="/data/user/0/ai.antigem/files/usr/tmp/android-33.jar"
 AAPT2="/data/user/0/ai.antigem/files/usr/bin/aapt2"
 JAVAC="/data/user/0/ai.antigem/files/usr/bin/javac"
