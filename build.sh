@@ -28,7 +28,8 @@ if [ "$MODE" = "lite" ]; then
         "$BUILD/src/com/linkctrl/app/LcKeyboardService.java"
   cp -r app/src/lite/java/. "$BUILD/src/"
   MANIFEST=app/src/lite/AndroidManifest.xml
-  KEYSTORE=keystore/linkctrl-lite.jks
+  # Keystores are in app/ directory
+  KEYSTORE="app/linkctrl-lite.jks"
   KS_PASS="linkctrl2026lite"
   KEY_PASS="linkctrl2026lite"
   KEY_ALIAS=linkctrl
@@ -38,7 +39,7 @@ else
   cp -r app/src/main/res "$BUILD/res"
   cp -r app/src/main/java "$BUILD/src"
   MANIFEST=app/src/main/AndroidManifest.xml
-  KEYSTORE=keystore/linkctrl-release.jks
+  KEYSTORE="app/linkctrl-release.jks"
   KS_PASS="linkctrl2026"
   KEY_PASS="linkctrl2026"
   KEY_ALIAS=linkctrl

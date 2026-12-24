@@ -1,0 +1,11 @@
+<resources>
+    <color name="bg">#0A0A0A</color>
+    <color name="surface">#141418</color>
+    <color name="surface2">#1C1C22</color>
+    <color name="purple">#6A0DAD</color>
+    <color name="blue">#00D1FF</color>
+    <color name="text">#F0F0F5</color>
+    <color name="muted">#9A9AA5</color>
+    <color name="danger">#FF5252</color>
+    <color name="success">#4CAF82</color>
+</resources>

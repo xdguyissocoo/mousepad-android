@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LINKCTRL</string>
+    <string name="accessibility_desc">LINKCTRL optional local input control. Only active when you explicitly start Phone Control. Does not read screen content or other apps; only injects taps, swipes and system keys from your paired PC on the same Wi-Fi. Open source: https://github.com/xdguyissocoo/linkctrl</string>
+</resources>
