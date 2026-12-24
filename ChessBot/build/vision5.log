@@ -1,0 +1,94 @@
+[cc_green] cc_green_start.png truth=(40,560,s=1000) detected=41.8,561.8 s=997.6 score=2566 (488ms)
+  bootstrap ok=true bottomWhite=true reason=null (103ms) boardErr=(1.8,1.8,-2.4)
+[cc_brown] cc_brown_start.png truth=(40,560,s=1000) detected=43.7,559.9 s=997.6 score=1389 (280ms)
+  bootstrap ok=true bottomWhite=true reason=null (35ms) boardErr=(3.7,-0.1,-2.4)
+[wiki_brown] wiki_brown_start.png truth=(80,560,s=920) detected=82.1,558.6 s=920.7 score=1389 (238ms)
+  bootstrap ok=true bottomWhite=true reason=null (48ms) boardErr=(2.1,-1.4,0.7)
+[wiki_blue] wiki_blue_start.png truth=(40,560,s=1000) detected=39.9,559.9 s=997.6 score=1196 (259ms)
+  bootstrap ok=true bottomWhite=true reason=null (19ms) boardErr=(-0.1,-0.1,-2.4)
+[alpha_green] alpha_green_start.png truth=(80,560,s=920) detected=81.1,561.1 s=919.5 score=2248 (229ms)
+  bootstrap ok=true bottomWhite=true reason=null (17ms) boardErr=(1.1,1.1,-0.5)
+[uscf_gray] uscf_gray_start.png truth=(40,560,s=1000) detected=46.2,566.2 s=987.6 score=319 (321ms)
+  bootstrap ok=false bottomWhite=true reason=Theme self-check failed (3 squares) (18ms) boardErr=(6.2,6.2,-12.4)
+[cc_green] cc_green_pos0.png wrong=0 occ=27 lowConf=17 avg=0.908 max=2.262 cls=14ms boardErr=(-0.8,-0.8,-2.4)
+[cc_green] cc_green_pos1.png wrong=0 occ=19 lowConf=6 avg=0.522 max=1.094 cls=6ms boardErr=(-0.2,-0.2,-1.1)
+[cc_green] cc_green_pos2.png wrong=0 occ=23 lowConf=6 avg=0.488 max=1.635 cls=7ms boardErr=(0.4,1.5,0.5)
+[cc_green] cc_green_pos3.png wrong=1 occ=26 lowConf=13 avg=0.820 max=2.406 cls=12ms boardErr=(4.7,4.7,-8.4)  BOARD_OFF
+    diffs: f6:Q->B
+[cc_green] cc_green_pos4.png wrong=0 occ=16 lowConf=13 avg=1.075 max=2.437 cls=6ms boardErr=(-0.8,-0.8,-2.4)
+[cc_green] cc_green_pos5.png wrong=0 occ=29 lowConf=6 avg=0.419 max=1.024 cls=8ms boardErr=(-0.2,-0.2,-1.1)
+[cc_green] cc_green_pos6.png wrong=0 occ=28 lowConf=11 avg=0.553 max=1.943 cls=7ms boardErr=(0.4,1.5,0.5)
+[cc_green] cc_green_pos7.png wrong=0 occ=26 lowConf=9 avg=0.482 max=1.144 cls=8ms boardErr=(1.8,-0.1,-2.4)
+[cc_green] cc_green_pos8.png wrong=0 occ=25 lowConf=14 avg=0.769 max=1.889 cls=6ms boardErr=(-2.3,-2.3,1.8)
+[cc_green] cc_green_pos9.png wrong=0 occ=31 lowConf=6 avg=0.424 max=1.089 cls=19ms boardErr=(-0.2,-0.2,-1.1)
+[cc_brown] cc_brown_pos0.png wrong=1 occ=27 lowConf=20 avg=0.892 max=2.361 cls=6ms boardErr=(-2.3,-2.3,1.8)
+    diffs: b4:Q->n
+[cc_brown] cc_brown_pos1.png wrong=0 occ=19 lowConf=11 avg=0.648 max=1.418 cls=5ms boardErr=(-0.2,-0.2,-1.0)
+[cc_brown] cc_brown_pos2.png wrong=1 occ=23 lowConf=13 avg=0.785 max=1.754 cls=6ms boardErr=(-0.3,0.0,2.0)
+    diffs: e5:Q->q
+[cc_brown] cc_brown_pos3.png wrong=2 occ=26 lowConf=14 avg=0.961 max=2.285 cls=6ms boardErr=(3.2,4.8,-7.8)  BOARD_OFF  INVALID:Black pawn on the back rank
+    diffs: h8:r->p f6:Q->r
+[cc_brown] cc_brown_pos4.png wrong=0 occ=16 lowConf=12 avg=0.886 max=1.673 cls=5ms boardErr=(-0.8,-0.8,-2.4)
+[cc_brown] cc_brown_pos5.png wrong=1 occ=29 lowConf=14 avg=0.667 max=2.031 cls=5ms boardErr=(-0.2,-0.2,-1.1)
+    diffs: f5:Q->q
+[cc_brown] cc_brown_pos6.png wrong=3 occ=28 lowConf=16 avg=0.793 max=1.928 cls=5ms boardErr=(-0.3,0.0,2.0)  INVALID:White pawn on the back rank
+    diffs: d7:Q->q a1:R->P h1:R->P
+[cc_brown] cc_brown_pos7.png wrong=1 occ=26 lowConf=2 avg=0.338 max=1.971 cls=5ms boardErr=(1.8,-0.1,-2.4)
+    diffs: a5:Q->q
+[cc_brown] cc_brown_pos8.png wrong=1 occ=25 lowConf=16 avg=0.830 max=2.057 cls=4ms boardErr=(-2.3,-2.3,1.8)
+    diffs: d1:Q->q
+    FEN invalid: r4r2/2B1kp1p/p1P1Bn2/1p2p1p1/3P2R1/PP3q2/3RPP1P/1N1q1K2 b - - 0 1 :: Your opponent's king is in check, so it is probably their turn. Wait for them to move, then tap ♞.
+[cc_brown] cc_brown_pos9.png wrong=1 occ=31 lowConf=14 avg=0.645 max=1.663 cls=5ms boardErr=(1.7,1.7,-1.1)  INVALID:Too many pieces
+    diffs: d1:Q->q
+[wiki_brown] wiki_brown_pos0.png wrong=2 occ=27 lowConf=19 avg=1.081 max=2.302 cls=5ms boardErr=(1.5,1.5,-5.9)
+    diffs: h5:P->B b4:Q->q
+[wiki_brown] wiki_brown_pos1.png wrong=0 occ=19 lowConf=12 avg=0.781 max=1.458 cls=3ms boardErr=(-0.2,-0.2,-1.0)
+[wiki_brown] wiki_brown_pos2.png wrong=3 occ=23 lowConf=13 avg=0.746 max=1.687 cls=4ms boardErr=(-0.3,0.0,2.0)
+    diffs: f8:r->b a7:r->b e5:Q->q
+[wiki_brown] wiki_brown_pos3.png wrong=3 occ=26 lowConf=18 avg=1.034 max=2.144 cls=6ms boardErr=(-0.1,1.8,-2.4)  INVALID:Black pawn on the back rank
+    diffs: d8:q->k h8:r->p f6:Q->K
+[wiki_brown] wiki_brown_pos4.png wrong=0 occ=16 lowConf=10 avg=0.763 max=1.425 cls=5ms boardErr=(0.7,-0.8,-2.4)
+[wiki_brown] wiki_brown_pos5.png wrong=0 occ=29 lowConf=17 avg=0.727 max=1.628 cls=6ms boardErr=(-0.2,-0.2,-1.1)
+[wiki_brown] wiki_brown_pos6.png wrong=0 occ=28 lowConf=17 avg=0.737 max=1.756 cls=6ms boardErr=(-0.3,0.0,2.0)
+[wiki_brown] wiki_brown_pos7.png wrong=0 occ=26 lowConf=18 avg=0.932 max=1.931 cls=17ms boardErr=(-0.1,-0.1,-2.4)
+[wiki_brown] wiki_brown_pos8.png wrong=0 occ=25 lowConf=17 avg=0.995 max=1.980 cls=12ms boardErr=(-2.3,-2.3,1.8)
+[wiki_brown] wiki_brown_pos9.png wrong=1 occ=31 lowConf=11 avg=0.570 max=1.633 cls=8ms boardErr=(1.7,1.7,-1.1)
+    diffs: h8:r->b
+[wiki_blue] wiki_blue_pos0.png wrong=1 occ=27 lowConf=4 avg=0.351 max=1.912 cls=6ms boardErr=(1.5,1.5,-5.9)
+    diffs: b4:Q->q
+[wiki_blue] wiki_blue_pos1.png wrong=1 occ=19 lowConf=4 avg=0.379 max=1.654 cls=5ms boardErr=(-0.2,-0.2,-1.0)
+    diffs: f1:B->b
+[wiki_blue] wiki_blue_pos2.png wrong=2 occ=23 lowConf=18 avg=0.987 max=1.883 cls=6ms boardErr=(-0.3,0.0,2.0)
+    diffs: e5:Q->q a1:R->B
+[wiki_blue] wiki_blue_pos3.png wrong=0 occ=26 lowConf=10 avg=0.543 max=1.808 cls=7ms boardErr=(-0.1,1.8,-2.4)
+[wiki_blue] wiki_blue_pos4.png wrong=0 occ=16 lowConf=2 avg=0.250 max=0.730 cls=5ms boardErr=(0.7,-0.8,-2.4)
+[wiki_blue] wiki_blue_pos5.png wrong=0 occ=29 lowConf=6 avg=0.360 max=1.551 cls=6ms boardErr=(-0.2,-0.2,-1.1)
+[wiki_blue] wiki_blue_pos6.png wrong=4 occ=28 lowConf=15 avg=0.924 max=2.040 cls=7ms boardErr=(-0.3,0.0,2.0)
+    diffs: a1:R->B c1:B->R f1:B->R h1:R->B
+[wiki_blue] wiki_blue_pos7.png wrong=0 occ=26 lowConf=2 avg=0.167 max=1.251 cls=6ms boardErr=(-0.1,-0.1,-2.4)
+[wiki_blue] wiki_blue_pos8.png wrong=2 occ=25 lowConf=2 avg=0.271 max=1.636 cls=6ms boardErr=(-2.3,-2.3,1.8)
+    diffs: e6:B->b d1:Q->q
+    FEN invalid: r4r2/2B1kp1p/p1P1bn2/1p2p1p1/3P2R1/PP3q2/3RPP1P/1N1q1K2 b - - 0 1 :: Your opponent's king is in check, so it is probably their turn. Wait for them to move, then tap ♞.
+[wiki_blue] wiki_blue_pos9.png wrong=2 occ=31 lowConf=11 avg=0.558 max=1.953 cls=7ms boardErr=(1.7,-0.2,-1.1)  INVALID:Too many pieces
+    diffs: h3:B->b d1:Q->q
+[alpha_green] alpha_green_pos0.png wrong=0 occ=27 lowConf=15 avg=0.816 max=1.839 cls=6ms boardErr=(4.0,1.5,-5.9)
+[alpha_green] alpha_green_pos1.png wrong=0 occ=19 lowConf=14 avg=0.842 max=1.212 cls=19ms boardErr=(-2.0,1.7,-1.0)
+[alpha_green] alpha_green_pos2.png wrong=0 occ=23 lowConf=0 avg=0.102 max=0.275 cls=4ms boardErr=(0.7,0.0,0.5)
+[alpha_green] alpha_green_pos3.png wrong=0 occ=26 lowConf=17 avg=0.943 max=1.529 cls=4ms boardErr=(-2.8,0.9,-0.9)
+[alpha_green] alpha_green_pos4.png wrong=0 occ=16 lowConf=10 avg=0.981 max=1.712 cls=3ms boardErr=(1.6,-1.2,-2.4)
+[alpha_green] alpha_green_pos5.png wrong=0 occ=29 lowConf=5 avg=0.429 max=0.904 cls=22ms boardErr=(3.6,0.7,-1.1)
+[alpha_green] alpha_green_pos6.png wrong=0 occ=28 lowConf=20 avg=0.905 max=1.582 cls=4ms boardErr=(-3.1,0.0,0.5)
+[alpha_green] alpha_green_pos7.png wrong=0 occ=26 lowConf=16 avg=0.800 max=1.327 cls=4ms boardErr=(-1.1,3.7,-2.4)
+[alpha_green] alpha_green_pos8.png wrong=0 occ=25 lowConf=9 avg=0.486 max=0.960 cls=4ms boardErr=(-1.8,-0.9,1.8)
+[alpha_green] alpha_green_pos9.png wrong=0 occ=31 lowConf=5 avg=0.408 max=0.827 cls=5ms boardErr=(3.6,1.7,-1.0)
+[uscf_gray] uscf_gray_pos0.png NO CALIBRATION
+[uscf_gray] uscf_gray_pos1.png NO CALIBRATION
+[uscf_gray] uscf_gray_pos2.png NO CALIBRATION
+[uscf_gray] uscf_gray_pos3.png NO CALIBRATION
+[uscf_gray] uscf_gray_pos4.png NO CALIBRATION
+[uscf_gray] uscf_gray_pos5.png NO CALIBRATION
+[uscf_gray] uscf_gray_pos6.png NO CALIBRATION
+[uscf_gray] uscf_gray_pos7.png NO CALIBRATION
+[uscf_gray] uscf_gray_pos8.png NO CALIBRATION
+[uscf_gray] uscf_gray_pos9.png NO CALIBRATION
+SUMMARY images perfect 31/60, squares wrong 33/3840 (99.14%), invalidFens=2, avgBootstrap=40ms, avgClassify=7ms

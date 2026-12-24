@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Chess AI</string>
+    <string name="accessibility_description">Moves chess pieces on your behalf by dragging on the screen. Reads no screen content.</string>
+</resources>

@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0B0F14"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="8dp">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="CYBERNET"
+            android:textColor="#00E5A8"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:fontFamily="monospace" />
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="● Disconnected"
+            android:textColor="#FF6B6B"
+            android:textSize="12sp"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Remote controller (SSH). Runs tools on YOUR Linux/Kali machine. No root needed on this phone."
+        android:textColor="#8B949E"
+        android:textSize="11sp"
+        android:paddingBottom="8dp" />
+
+    <!-- Connection panel -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/panel_bg"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <EditText
+                android:id="@+id/hostInput"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="2"
+                android:hint="Host / IP (your Kali)"
+                android:textColor="#E6EDF3"
+                android:textColorHint="#6E7681"
+                android:background="#1B2430"
+                android:padding="8dp"
+                android:singleLine="true"
+                android:textSize="13sp"
+                android:inputType="textUri" />
+            <Space android:layout_width="6dp" android:layout_height="1dp"/>
+            <EditText
+                android:id="@+id/portInput"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:hint="Port 22"
+                android:text="22"
+                android:textColor="#E6EDF3"
+                android:textColorHint="#6E7681"
+                android:background="#1B2430"
+                android:padding="8dp"
+                android:singleLine="true"
+                android:textSize="13sp"
+                android:inputType="number" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+            <EditText
+                android:id="@+id/userInput"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:hint="Username"
+                android:textColor="#E6EDF3"
+                android:textColorHint="#6E7681"
+                android:background="#1B2430"
+                android:padding="8dp"
+                android:singleLine="true"
+                android:textSize="13sp"
+                android:inputType="text" />
+            <Space android:layout_width="6dp" android:layout_height="1dp"/>
+            <EditText
+                android:id="@+id/passInput"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:hint="Password"
+                android:textColor="#E6EDF3"
+                android:textColorHint="#6E7681"
+                android:background="#1B2430"
+                android:padding="8dp"
+                android:singleLine="true"
+                android:textSize="13sp"
+                android:inputType="textPassword" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+            <Button
+                android:id="@+id/connectBtn"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="CONNECT"
+                android:textStyle="bold"
+                android:textColor="#0B0F14"
+                android:background="@drawable/btn_accent"
+                android:fontFamily="monospace" />
+            <Space android:layout_width="6dp" android:layout_height="1dp"/>
+            <Button
+                android:id="@+id/disconnectBtn"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="DISCONNECT"
+                android:textColor="#E6EDF3"
+                android:background="@drawable/btn_panel"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Mode toggle -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+        <Button
+            android:id="@+id/modeGuiBtn"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:text="GUI MODE"
+            android:textStyle="bold"
+            android:textColor="#0B0F14"
+            android:background="@drawable/btn_accent"
+            android:fontFamily="monospace" />
+        <Space android:layout_width="6dp" android:layout_height="1dp"/>
+        <Button
+            android:id="@+id/modeTermBtn"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:text="TERMINAL MODE"
+            android:textColor="#E6EDF3"
+            android:background="@drawable/btn_panel"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+
+    <!-- GUI MODE -->
+    <LinearLayout
+        android:id="@+id/guiPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/panel_bg"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TOOLS"
+            android:textColor="#4FC3F7"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:textSize="12sp"
+            android:paddingBottom="6dp"/>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button android:id="@+id/toolNmap" android:layout_width="wrap_content" android:layout_height="36dp" android:text="nmap" android:textColor="#E6EDF3" android:background="@drawable/btn_panel" android:fontFamily="monospace" android:layout_marginEnd="6dp" android:minWidth="0dp" android:paddingLeft="12dp" android:paddingRight="12dp"/>
+                <Button android:id="@+id/toolWireshark" android:layout_width="wrap_content" android:layout_height="36dp" android:text="wireshark/tshark" android:textColor="#E6EDF3" android:background="@drawable/btn_panel" android:fontFamily="monospace" android:layout_marginEnd="6dp" android:minWidth="0dp" android:paddingLeft="12dp" android:paddingRight="12dp"/>
+                <Button android:id="@+id/toolAircrack" android:layout_width="wrap_content" android:layout_height="36dp" android:text="aircrack-ng" android:textColor="#E6EDF3" android:background="@drawable/btn_panel" android:fontFamily="monospace" android:layout_marginEnd="6dp" android:minWidth="0dp" android:paddingLeft="12dp" android:paddingRight="12dp"/>
+                <Button android:id="@+id/toolIfconfig" android:layout_width="wrap_content" android:layout_height="36dp" android:text="ifconfig/ip" android:textColor="#E6EDF3" android:background="@drawable/btn_panel" android:fontFamily="monospace" android:layout_marginEnd="6dp" android:minWidth="0dp" android:paddingLeft="12dp" android:paddingRight="12dp"/>
+                <Button android:id="@+id/toolNetstat" android:layout_width="wrap_content" android:layout_height="36dp" android:text="netstat/ss" android:textColor="#E6EDF3" android:background="@drawable/btn_panel" android:fontFamily="monospace" android:layout_marginEnd="6dp" android:minWidth="0dp" android:paddingLeft="12dp" android:paddingRight="12dp"/>
+                <Button android:id="@+id/toolPing" android:layout_width="wrap_content" android:layout_height="36dp" android:text="ping" android:textColor="#E6EDF3" android:background="@drawable/btn_panel" android:fontFamily="monospace" android:minWidth="0dp" android:paddingLeft="12dp" android:paddingRight="12dp"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/toolHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selected: nmap — network scanner"
+            android:textColor="#8B949E"
+            android:textSize="11sp"
+            android:paddingTop="8dp"
+            android:paddingBottom="4dp" />
+
+        <EditText
+            android:id="@+id/targetInput"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:hint="Target (e.g. 192.168.1.1 or 10.0.0.0/24)"
+            android:textColor="#E6EDF3"
+            android:textColorHint="#6E7681"
+            android:background="#1B2430"
+            android:padding="8dp"
+            android:singleLine="true"
+            android:textSize="13sp"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/optionsInput"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="6dp"
+            android:hint="Options (e.g. -sV -T4 -p 1-1000)"
+            android:textColor="#E6EDF3"
+            android:textColorHint="#6E7681"
+            android:background="#1B2430"
+            android:padding="8dp"
+            android:singleLine="true"
+            android:textSize="13sp"
+            android:inputType="text" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+            <Button
+                android:id="@+id/runBtn"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="RUN TOOL"
+                android:textStyle="bold"
+                android:textColor="#0B0F14"
+                android:background="@drawable/btn_accent"
+                android:fontFamily="monospace" />
+            <Space android:layout_width="6dp" android:layout_height="1dp"/>
+            <Button
+                android:id="@+id/stopBtn"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="STOP"
+                android:textColor="#FF6B6B"
+                android:background="@drawable/btn_panel"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- TERMINAL MODE -->
+    <LinearLayout
+        android:id="@+id/termPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:layout_marginBottom="8dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text=" $ "
+            android:textColor="#00E5A8"
+            android:textSize="16sp"
+            android:gravity="center_vertical"
+            android:fontFamily="monospace"
+            android:background="#141B24"
+            android:paddingLeft="8dp" />
+        <EditText
+            android:id="@+id/termInput"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:hint="command (runs on remote)"
+            android:textColor="#E6EDF3"
+            android:textColorHint="#6E7681"
+            android:background="#141B24"
+            android:padding="8dp"
+            android:singleLine="true"
+            android:textSize="13sp"
+            android:fontFamily="monospace"
+            android:imeOptions="actionSend"
+            android:inputType="text" />
+        <Button
+            android:id="@+id/sendBtn"
+            android:layout_width="72dp"
+            android:layout_height="40dp"
+            android:text="SEND"
+            android:textStyle="bold"
+            android:textColor="#0B0F14"
+            android:background="@drawable/btn_accent"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+
+    <!-- Output -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:background="@drawable/panel_bg"
+        android:padding="8dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="OUTPUT"
+                android:textColor="#4FC3F7"
+                android:textStyle="bold"
+                android:fontFamily="monospace"
+                android:textSize="12sp"/>
+            <TextView
+                android:id="@+id/clearBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CLEAR"
+                android:textColor="#8B949E"
+                android:fontFamily="monospace"
+                android:textSize="12sp"
+                android:padding="4dp"/>
+        </LinearLayout>
+        <ScrollView
+            android:id="@+id/outputScroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:layout_marginTop="4dp">
+            <TextView
+                android:id="@+id/outputText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CyberNet ready.\n1) Enter your Linux/Kali SSH details above.\n2) Tap CONNECT.\n3) Use GUI mode to run tools, or Terminal mode for any command.\n\nNote: nmap/wireshark/aircrack-ng must be installed on the REMOTE machine.\nThis app does not bypass Android restrictions or root."
+                android:textColor="#C9D1D9"
+                android:textSize="12sp"
+                android:fontFamily="monospace"
+                android:textIsSelectable="true"
+                android:lineSpacingExtra="2dp" />
+        </ScrollView>
+    </LinearLayout>
+
+</LinearLayout>

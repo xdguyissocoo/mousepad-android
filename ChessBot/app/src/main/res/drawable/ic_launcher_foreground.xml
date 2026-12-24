@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- dark blue circle -->
+    <path
+        android:fillColor="#1B2C8C"
+        android:pathData="M54,54m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0"/>
+    <!-- simplified chess knight silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,76 L72,76 L72,70 L66,70 C66,60 70,52 74,46 L76,42 L71,34 L65,36 L61,32 L53,31 L44,35 L37,44 L35,54 L39,59 L45,57 L49,60 L46,65 L42,70 L39,70 Z"/>
+    <!-- eye dot -->
+    <path
+        android:fillColor="#1B2C8C"
+        android:pathData="M58,43m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    <!-- accent sparkle -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M77,30 L79,35 L84,37 L79,39 L77,44 L75,39 L70,37 L75,35 Z"/>
+</vector>

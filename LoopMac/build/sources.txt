@@ -1,0 +1,9 @@
+/data/user/0/ai.antigem/files/home/projects/LoopMac/src/com/antigem/loopmac/Step.java
+/data/user/0/ai.antigem/files/home/projects/LoopMac/src/com/antigem/loopmac/Store.java
+/data/user/0/ai.antigem/files/home/projects/LoopMac/src/com/antigem/loopmac/MainActivity.java
+/data/user/0/ai.antigem/files/home/projects/LoopMac/src/com/antigem/loopmac/PickPointActivity.java
+/data/user/0/ai.antigem/files/home/projects/LoopMac/src/com/antigem/loopmac/MacroAccessibilityService.java
+/data/user/0/ai.antigem/files/home/projects/LoopMac/src/com/antigem/loopmac/MacroService.java
+/data/user/0/ai.antigem/files/home/projects/LoopMac/src/com/antigem/loopmac/StopReceiver.java
+/data/user/0/ai.antigem/files/home/projects/LoopMac/src/com/antigem/loopmac/Macro.java
+/data/user/0/ai.antigem/files/home/projects/LoopMac/build/gen/com/antigem/loopmac/R.java

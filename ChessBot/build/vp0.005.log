@@ -1,0 +1,96 @@
+[cc_green] cc_green_start.png truth=(40,560,s=1000) detected=41.8,561.8 s=997.6 score=2566 (262ms)
+  bootstrap ok=true bottomWhite=true reason=null (101ms) boardErr=(1.8,1.8,-2.4)
+[cc_brown] cc_brown_start.png truth=(40,560,s=1000) detected=43.7,559.9 s=997.6 score=1389 (177ms)
+  bootstrap ok=true bottomWhite=true reason=null (62ms) boardErr=(3.7,-0.1,-2.4)
+[wiki_brown] wiki_brown_start.png truth=(80,560,s=920) detected=82.1,558.6 s=920.7 score=1389 (163ms)
+  bootstrap ok=true bottomWhite=true reason=null (109ms) boardErr=(2.1,-1.4,0.7)
+[wiki_blue] wiki_blue_start.png truth=(40,560,s=1000) detected=39.9,559.9 s=997.6 score=1196 (128ms)
+  bootstrap ok=true bottomWhite=true reason=null (24ms) boardErr=(-0.1,-0.1,-2.4)
+[alpha_green] alpha_green_start.png truth=(80,560,s=920) detected=81.1,561.1 s=919.5 score=2248 (143ms)
+  bootstrap ok=true bottomWhite=true reason=null (11ms) boardErr=(1.1,1.1,-0.5)
+[uscf_gray] uscf_gray_start.png truth=(40,560,s=1000) detected=46.2,566.2 s=987.6 score=319 (137ms)
+  bootstrap ok=true bottomWhite=true reason=null (10ms) boardErr=(6.2,6.2,-12.4)
+[cc_green] cc_green_pos0.png wrong=0 occ=27 lowConf=17 avg=0.908 max=2.262 cls=16ms boardErr=(-0.8,-0.8,-2.4)
+[cc_green] cc_green_pos1.png wrong=0 occ=19 lowConf=6 avg=0.522 max=1.094 cls=6ms boardErr=(-0.2,-0.2,-1.1)
+[cc_green] cc_green_pos2.png wrong=0 occ=23 lowConf=6 avg=0.488 max=1.635 cls=7ms boardErr=(0.4,1.5,0.5)
+[cc_green] cc_green_pos3.png wrong=1 occ=26 lowConf=13 avg=0.820 max=2.406 cls=8ms boardErr=(4.7,4.7,-8.4)  BOARD_OFF
+    diffs: f6:Q->B
+[cc_green] cc_green_pos4.png wrong=0 occ=16 lowConf=13 avg=1.075 max=2.437 cls=6ms boardErr=(-0.8,-0.8,-2.4)
+[cc_green] cc_green_pos5.png wrong=0 occ=29 lowConf=6 avg=0.419 max=1.024 cls=8ms boardErr=(-0.2,-0.2,-1.1)
+[cc_green] cc_green_pos6.png wrong=1 occ=28 lowConf=11 avg=0.544 max=1.943 cls=8ms boardErr=(0.4,1.5,0.5)
+    diffs: d7:Q->q
+[cc_green] cc_green_pos7.png wrong=0 occ=26 lowConf=9 avg=0.482 max=1.144 cls=8ms boardErr=(1.8,-0.1,-2.4)
+[cc_green] cc_green_pos8.png wrong=0 occ=25 lowConf=14 avg=0.769 max=1.889 cls=5ms boardErr=(-2.3,-2.3,1.8)
+[cc_green] cc_green_pos9.png wrong=0 occ=31 lowConf=6 avg=0.424 max=1.089 cls=7ms boardErr=(-0.2,-0.2,-1.1)
+[cc_brown] cc_brown_pos0.png wrong=1 occ=27 lowConf=20 avg=0.880 max=2.017 cls=5ms boardErr=(-2.3,-2.3,1.8)  INVALID:Found 2 white king(s) and 1 black king(s)
+    diffs: b4:Q->K
+[cc_brown] cc_brown_pos1.png wrong=0 occ=19 lowConf=11 avg=0.648 max=1.418 cls=5ms boardErr=(-0.2,-0.2,-1.0)
+[cc_brown] cc_brown_pos2.png wrong=1 occ=23 lowConf=13 avg=0.798 max=1.879 cls=5ms boardErr=(-0.3,0.0,2.0)
+    diffs: e5:Q->q
+[cc_brown] cc_brown_pos3.png wrong=2 occ=26 lowConf=14 avg=0.966 max=2.417 cls=5ms boardErr=(3.2,4.8,-7.8)  BOARD_OFF  INVALID:Black pawn on the back rank
+    diffs: h8:r->p f6:Q->P
+[cc_brown] cc_brown_pos4.png wrong=0 occ=16 lowConf=12 avg=0.917 max=2.162 cls=5ms boardErr=(-0.8,-0.8,-2.4)
+[cc_brown] cc_brown_pos5.png wrong=0 occ=29 lowConf=14 avg=0.654 max=1.626 cls=7ms boardErr=(-0.2,-0.2,-1.1)
+[cc_brown] cc_brown_pos6.png wrong=3 occ=28 lowConf=16 avg=0.795 max=1.928 cls=7ms boardErr=(-0.3,0.0,2.0)  INVALID:White pawn on the back rank
+    diffs: d7:Q->q a1:R->P h1:R->r
+[cc_brown] cc_brown_pos7.png wrong=0 occ=26 lowConf=2 avg=0.290 max=0.701 cls=7ms boardErr=(1.8,-0.1,-2.4)
+[cc_brown] cc_brown_pos8.png wrong=0 occ=25 lowConf=16 avg=0.837 max=1.838 cls=7ms boardErr=(-2.3,-2.3,1.8)
+[cc_brown] cc_brown_pos9.png wrong=1 occ=31 lowConf=14 avg=0.645 max=1.663 cls=9ms boardErr=(1.7,1.7,-1.1)  INVALID:Too many pieces
+    diffs: d1:Q->q
+[wiki_brown] wiki_brown_pos0.png wrong=1 occ=27 lowConf=19 avg=1.035 max=2.220 cls=8ms boardErr=(1.5,1.5,-5.9)
+    diffs: h5:P->B
+[wiki_brown] wiki_brown_pos1.png wrong=0 occ=19 lowConf=12 avg=0.781 max=1.458 cls=5ms boardErr=(-0.2,-0.2,-1.0)
+[wiki_brown] wiki_brown_pos2.png wrong=2 occ=23 lowConf=13 avg=0.736 max=1.627 cls=6ms boardErr=(-0.3,0.0,2.0)
+    diffs: f8:r->b a7:r->b
+[wiki_brown] wiki_brown_pos3.png wrong=3 occ=26 lowConf=18 avg=1.034 max=2.144 cls=7ms boardErr=(-0.1,1.8,-2.4)  INVALID:Black pawn on the back rank
+    diffs: d8:q->k h8:r->p f6:Q->K
+[wiki_brown] wiki_brown_pos4.png wrong=0 occ=16 lowConf=10 avg=0.785 max=1.425 cls=5ms boardErr=(0.7,-0.8,-2.4)
+[wiki_brown] wiki_brown_pos5.png wrong=0 occ=29 lowConf=17 avg=0.727 max=1.628 cls=8ms boardErr=(-0.2,-0.2,-1.1)
+[wiki_brown] wiki_brown_pos6.png wrong=0 occ=28 lowConf=17 avg=0.737 max=1.756 cls=7ms boardErr=(-0.3,0.0,2.0)
+[wiki_brown] wiki_brown_pos7.png wrong=0 occ=26 lowConf=18 avg=0.932 max=1.931 cls=8ms boardErr=(-0.1,-0.1,-2.4)
+[wiki_brown] wiki_brown_pos8.png wrong=0 occ=25 lowConf=17 avg=1.001 max=1.980 cls=6ms boardErr=(-2.3,-2.3,1.8)
+[wiki_brown] wiki_brown_pos9.png wrong=1 occ=31 lowConf=11 avg=0.570 max=1.633 cls=9ms boardErr=(1.7,1.7,-1.1)
+    diffs: h8:r->b
+[wiki_blue] wiki_blue_pos0.png wrong=0 occ=27 lowConf=4 avg=0.307 max=0.990 cls=7ms boardErr=(1.5,1.5,-5.9)
+[wiki_blue] wiki_blue_pos1.png wrong=0 occ=19 lowConf=3 avg=0.319 max=0.929 cls=6ms boardErr=(-0.2,-0.2,-1.0)
+[wiki_blue] wiki_blue_pos2.png wrong=1 occ=23 lowConf=18 avg=0.995 max=2.050 cls=7ms boardErr=(-0.3,0.0,2.0)
+    diffs: a1:R->B
+[wiki_blue] wiki_blue_pos3.png wrong=0 occ=26 lowConf=10 avg=0.543 max=1.808 cls=7ms boardErr=(-0.1,1.8,-2.4)
+[wiki_blue] wiki_blue_pos4.png wrong=0 occ=16 lowConf=2 avg=0.252 max=0.756 cls=5ms boardErr=(0.7,-0.8,-2.4)
+[wiki_blue] wiki_blue_pos5.png wrong=0 occ=29 lowConf=6 avg=0.360 max=1.551 cls=7ms boardErr=(-0.2,-0.2,-1.1)
+[wiki_blue] wiki_blue_pos6.png wrong=5 occ=28 lowConf=15 avg=0.924 max=2.040 cls=7ms boardErr=(-0.3,0.0,2.0)
+    diffs: d7:Q->q a1:R->B c1:B->R f1:B->R h1:R->B
+[wiki_blue] wiki_blue_pos7.png wrong=0 occ=26 lowConf=2 avg=0.167 max=1.251 cls=7ms boardErr=(-0.1,-0.1,-2.4)
+[wiki_blue] wiki_blue_pos8.png wrong=0 occ=25 lowConf=0 avg=0.176 max=0.609 cls=8ms boardErr=(-2.3,-2.3,1.8)
+[wiki_blue] wiki_blue_pos9.png wrong=0 occ=31 lowConf=11 avg=0.506 max=1.373 cls=8ms boardErr=(1.7,-0.2,-1.1)
+[alpha_green] alpha_green_pos0.png wrong=0 occ=27 lowConf=15 avg=0.816 max=1.839 cls=7ms boardErr=(4.0,1.5,-5.9)
+[alpha_green] alpha_green_pos1.png wrong=0 occ=19 lowConf=14 avg=0.842 max=1.212 cls=5ms boardErr=(-2.0,1.7,-1.0)
+[alpha_green] alpha_green_pos2.png wrong=0 occ=23 lowConf=1 avg=0.122 max=0.727 cls=6ms boardErr=(0.7,0.0,0.5)
+[alpha_green] alpha_green_pos3.png wrong=0 occ=26 lowConf=17 avg=0.943 max=1.529 cls=6ms boardErr=(-2.8,0.9,-0.9)
+[alpha_green] alpha_green_pos4.png wrong=0 occ=16 lowConf=10 avg=1.012 max=1.999 cls=5ms boardErr=(1.6,-1.2,-2.4)
+[alpha_green] alpha_green_pos5.png wrong=0 occ=29 lowConf=5 avg=0.429 max=0.904 cls=7ms boardErr=(3.6,0.7,-1.1)
+[alpha_green] alpha_green_pos6.png wrong=0 occ=28 lowConf=20 avg=0.905 max=1.582 cls=7ms boardErr=(-3.1,0.0,0.5)
+[alpha_green] alpha_green_pos7.png wrong=0 occ=26 lowConf=16 avg=0.800 max=1.327 cls=7ms boardErr=(-1.1,3.7,-2.4)
+[alpha_green] alpha_green_pos8.png wrong=0 occ=25 lowConf=9 avg=0.507 max=1.264 cls=6ms boardErr=(-1.8,-0.9,1.8)
+[alpha_green] alpha_green_pos9.png wrong=0 occ=31 lowConf=5 avg=0.408 max=0.827 cls=7ms boardErr=(3.6,1.7,-1.0)
+[uscf_gray] uscf_gray_pos0.png wrong=6 occ=27 lowConf=19 avg=1.173 max=2.152 cls=7ms boardErr=(-3.8,2.0,1.8)  INVALID:Too many pawns
+    diffs: h5:P->p b4:Q->N b3:P->p g3:R->N a2:P->p e2:P->p
+[uscf_gray] uscf_gray_pos1.png wrong=5 occ=19 lowConf=13 avg=1.140 max=2.226 cls=6ms boardErr=(-3.0,4.1,-1.0)
+    diffs: d5:P->p a4:P->p e2:P->p g2:P->p f1:B->b
+[uscf_gray] uscf_gray_pos2.png wrong=2 occ=23 lowConf=19 avg=1.324 max=2.021 cls=6ms boardErr=(-1.0,1.2,0.0)
+    diffs: g6:P->p e4:P->p
+[uscf_gray] uscf_gray_pos3.png wrong=4 occ=26 lowConf=16 avg=1.024 max=2.259 cls=7ms boardErr=(3.7,3.7,-0.4)  INVALID:Too many pawns
+    diffs: f6:Q->B f3:P->p e2:P->p g2:P->p
+[uscf_gray] uscf_gray_pos4.png wrong=5 occ=16 lowConf=12 avg=1.255 max=2.257 cls=5ms boardErr=(-0.8,-0.8,5.1)
+    diffs: c4:P->p e4:P->p b3:P->p a2:P->p a1:R->Q
+[uscf_gray] uscf_gray_pos5.png wrong=6 occ=29 lowConf=23 avg=1.447 max=2.125 cls=7ms boardErr=(5.4,4.5,-8.7)  BOARD_OFF  INVALID:Black pawn on the back rank
+    diffs: a8:r->p e8:k->K h8:r->n a4:P->p g4:P->p a1:R->N
+[uscf_gray] uscf_gray_pos6.png wrong=8 occ=28 lowConf=21 avg=1.219 max=2.232 cls=7ms boardErr=(-3.8,2.0,2.0)  INVALID:Too many pawns
+    diffs: c4:P->p f3:P->p a2:P->p b2:P->B d2:P->B e2:P->p f1:B->b h1:R->b
+[uscf_gray] uscf_gray_pos7.png wrong=5 occ=26 lowConf=17 avg=1.108 max=2.191 cls=7ms boardErr=(3.9,3.9,-0.3)  INVALID:Too many pawns
+    diffs: a5:Q->B a4:P->p g4:P->p a2:P->p e2:P->p
+[uscf_gray] uscf_gray_pos8.png wrong=4 occ=25 lowConf=18 avg=1.198 max=2.131 cls=7ms boardErr=(2.0,2.0,1.8)  INVALID:Too many pawns
+    diffs: c6:P->p g4:R->b b3:P->p e2:P->p
+[uscf_gray] uscf_gray_pos9.png wrong=3 occ=31 lowConf=19 avg=1.114 max=2.276 cls=8ms boardErr=(-3.0,3.7,-1.0)  INVALID:Too many pawns
+    diffs: c4:P->p h3:B->b a2:P->p
+SUMMARY images perfect 37/60, squares wrong 71/3840 (98.15%), invalidFens=0, avgBootstrap=52ms, avgClassify=6ms

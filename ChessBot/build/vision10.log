@@ -1,0 +1,96 @@
+[cc_green] cc_green_start.png truth=(40,560,s=1000) detected=38.9,563.7 s=997.6 score=2566 (438ms)
+  bootstrap ok=true bottomWhite=true reason=null (89ms) boardErr=(-1.1,3.7,-2.4)
+[cc_brown] cc_brown_start.png truth=(40,560,s=1000) detected=42.7,559.9 s=997.6 score=1389 (334ms)
+  bootstrap ok=true bottomWhite=true reason=null (52ms) boardErr=(2.7,-0.1,-2.4)
+[wiki_brown] wiki_brown_start.png truth=(80,560,s=920) detected=78.6,558.6 s=920.7 score=1389 (287ms)
+  bootstrap ok=true bottomWhite=true reason=null (13ms) boardErr=(-1.4,-1.4,0.7)
+[wiki_blue] wiki_blue_start.png truth=(40,560,s=1000) detected=38.9,559.9 s=997.6 score=1196 (335ms)
+  bootstrap ok=true bottomWhite=true reason=null (14ms) boardErr=(-1.1,-0.1,-2.4)
+[alpha_green] alpha_green_start.png truth=(80,560,s=920) detected=77.4,561.1 s=919.5 score=2248 (315ms)
+  bootstrap ok=true bottomWhite=true reason=null (17ms) boardErr=(-2.6,1.1,-0.5)
+[uscf_gray] uscf_gray_start.png truth=(40,560,s=1000) detected=45.7,565.7 s=987.6 score=300 (330ms)
+  bootstrap ok=true bottomWhite=true reason=null (10ms) boardErr=(5.7,5.7,-12.4)
+[cc_green] cc_green_pos0.png wrong=0 occ=27 lowConf=10 avg=0.686 max=1.628 cls=8ms boardErr=(0.2,1.1,-2.4)
+[cc_green] cc_green_pos1.png wrong=0 occ=19 lowConf=15 avg=1.123 max=2.573 cls=6ms boardErr=(0.7,-0.2,-1.1)
+[cc_green] cc_green_pos2.png wrong=1 occ=23 lowConf=15 avg=0.950 max=2.243 cls=6ms boardErr=(0.4,-0.4,0.5)
+    diffs: e5:Q->R
+[cc_green] cc_green_pos3.png wrong=0 occ=26 lowConf=10 avg=0.563 max=1.548 cls=7ms boardErr=(-1.0,0.9,-0.9)
+[cc_green] cc_green_pos4.png wrong=0 occ=16 lowConf=13 avg=1.334 max=2.501 cls=5ms boardErr=(1.1,-0.8,-2.4)
+[cc_green] cc_green_pos5.png wrong=0 occ=29 lowConf=18 avg=0.888 max=2.212 cls=7ms boardErr=(0.7,-0.2,-1.1)
+[cc_green] cc_green_pos6.png wrong=0 occ=28 lowConf=21 avg=0.932 max=2.426 cls=8ms boardErr=(-2.1,-2.9,4.5)
+[cc_green] cc_green_pos7.png wrong=1 occ=26 lowConf=19 avg=1.015 max=2.531 cls=7ms boardErr=(2.7,2.7,-2.4)
+    diffs: a5:Q->B
+[cc_green] cc_green_pos8.png wrong=0 occ=25 lowConf=15 avg=1.002 max=2.315 cls=7ms boardErr=(-2.3,-2.3,1.8)
+[cc_green] cc_green_pos9.png wrong=0 occ=31 lowConf=19 avg=0.941 max=2.164 cls=8ms boardErr=(0.7,-0.2,-1.1)
+[cc_brown] cc_brown_pos0.png wrong=0 occ=27 lowConf=13 avg=0.649 max=1.761 cls=6ms boardErr=(-2.3,-2.3,1.8)
+[cc_brown] cc_brown_pos1.png wrong=0 occ=19 lowConf=4 avg=0.416 max=1.215 cls=5ms boardErr=(-0.2,-0.2,-1.0)
+[cc_brown] cc_brown_pos2.png wrong=1 occ=23 lowConf=13 avg=0.736 max=1.674 cls=6ms boardErr=(-0.3,0.0,2.0)
+    diffs: e5:Q->q
+[cc_brown] cc_brown_pos3.png wrong=3 occ=26 lowConf=18 avg=1.110 max=2.441 cls=6ms boardErr=(3.2,2.9,-0.3)  INVALID:White pawn on the back rank
+    diffs: f6:Q->q a1:R->P h1:R->P
+[cc_brown] cc_brown_pos4.png wrong=1 occ=16 lowConf=12 avg=0.834 max=2.336 cls=5ms boardErr=(-0.9,-1.7,-2.4)  INVALID:Found 1 white king(s) and 0 black king(s)
+    diffs: e5:k->P
+[cc_brown] cc_brown_pos5.png wrong=0 occ=29 lowConf=7 avg=0.443 max=1.176 cls=7ms boardErr=(-0.2,-0.2,-1.1)
+[cc_brown] cc_brown_pos6.png wrong=3 occ=28 lowConf=16 avg=0.742 max=1.902 cls=7ms boardErr=(-0.3,0.0,2.0)  INVALID:White pawn on the back rank
+    diffs: d7:Q->q a1:R->P h1:R->P
+[cc_brown] cc_brown_pos7.png wrong=1 occ=26 lowConf=8 avg=0.556 max=1.828 cls=6ms boardErr=(1.8,1.8,-2.4)
+    diffs: c7:R->P
+[cc_brown] cc_brown_pos8.png wrong=0 occ=25 lowConf=10 avg=0.603 max=1.962 cls=6ms boardErr=(-2.3,-2.3,1.8)
+[cc_brown] cc_brown_pos9.png wrong=0 occ=31 lowConf=4 avg=0.368 max=1.127 cls=7ms boardErr=(-0.2,-0.2,-1.1)
+[wiki_brown] wiki_brown_pos0.png wrong=0 occ=27 lowConf=0 avg=0.066 max=0.250 cls=7ms boardErr=(-2.3,-2.3,1.8)
+[wiki_brown] wiki_brown_pos1.png wrong=0 occ=19 lowConf=0 avg=0.100 max=0.370 cls=5ms boardErr=(-0.2,-0.2,-1.0)
+[wiki_brown] wiki_brown_pos2.png wrong=2 occ=23 lowConf=12 avg=0.747 max=1.841 cls=6ms boardErr=(-0.3,0.0,2.0)
+    diffs: f8:r->b a7:r->b
+[wiki_brown] wiki_brown_pos3.png wrong=0 occ=26 lowConf=12 avg=0.620 max=1.538 cls=6ms boardErr=(2.7,-0.1,-2.4)
+[wiki_brown] wiki_brown_pos4.png wrong=0 occ=16 lowConf=5 avg=0.549 max=1.603 cls=5ms boardErr=(-0.9,-1.7,-2.4)
+[wiki_brown] wiki_brown_pos5.png wrong=0 occ=29 lowConf=0 avg=0.057 max=0.155 cls=7ms boardErr=(-0.2,-0.2,-1.1)
+[wiki_brown] wiki_brown_pos6.png wrong=0 occ=28 lowConf=18 avg=0.775 max=1.777 cls=7ms boardErr=(-0.3,0.0,2.0)
+[wiki_brown] wiki_brown_pos7.png wrong=0 occ=26 lowConf=12 avg=0.632 max=1.608 cls=6ms boardErr=(2.7,-0.1,-2.4)
+[wiki_brown] wiki_brown_pos8.png wrong=0 occ=25 lowConf=0 avg=0.163 max=0.515 cls=6ms boardErr=(-2.3,-2.3,1.8)
+[wiki_brown] wiki_brown_pos9.png wrong=0 occ=31 lowConf=0 avg=0.104 max=0.353 cls=7ms boardErr=(-0.2,-0.2,-1.1)
+[wiki_blue] wiki_blue_pos0.png wrong=0 occ=27 lowConf=5 avg=0.387 max=1.185 cls=7ms boardErr=(-1.4,-3.3,1.8)
+[wiki_blue] wiki_blue_pos1.png wrong=0 occ=19 lowConf=14 avg=1.147 max=1.886 cls=5ms boardErr=(2.6,-0.2,-1.0)
+[wiki_blue] wiki_blue_pos2.png wrong=5 occ=23 lowConf=14 avg=1.119 max=2.152 cls=6ms boardErr=(1.7,2.0,-2.0)  INVALID:Found 2 white king(s) and 1 black king(s)
+    diffs: e5:Q->K g3:B->R a1:R->B f1:B->R g1:R->B
+[wiki_blue] wiki_blue_pos3.png wrong=0 occ=26 lowConf=1 avg=0.157 max=0.782 cls=6ms boardErr=(-0.1,-0.1,-2.4)
+[wiki_blue] wiki_blue_pos4.png wrong=0 occ=16 lowConf=5 avg=0.459 max=1.004 cls=5ms boardErr=(0.6,-1.3,-2.4)
+[wiki_blue] wiki_blue_pos5.png wrong=0 occ=29 lowConf=7 avg=0.416 max=1.371 cls=7ms boardErr=(-0.2,-0.2,-1.1)
+[wiki_blue] wiki_blue_pos6.png wrong=5 occ=28 lowConf=19 avg=1.066 max=2.118 cls=7ms boardErr=(-0.3,0.0,2.0)
+    diffs: d7:Q->q a1:R->B c1:B->R f1:B->R h1:R->B
+[wiki_blue] wiki_blue_pos7.png wrong=0 occ=26 lowConf=2 avg=0.160 max=1.161 cls=6ms boardErr=(-1.1,-0.1,-2.4)
+[wiki_blue] wiki_blue_pos8.png wrong=0 occ=25 lowConf=0 avg=0.201 max=0.618 cls=6ms boardErr=(-2.3,-2.3,1.8)
+[wiki_blue] wiki_blue_pos9.png wrong=0 occ=31 lowConf=4 avg=0.286 max=0.881 cls=7ms boardErr=(-0.2,-0.2,-1.1)
+[alpha_green] alpha_green_pos0.png wrong=0 occ=27 lowConf=20 avg=1.022 max=1.751 cls=6ms boardErr=(-1.4,-3.3,1.8)
+[alpha_green] alpha_green_pos1.png wrong=0 occ=19 lowConf=0 avg=0.258 max=0.543 cls=5ms boardErr=(-1.1,1.7,-1.0)
+[alpha_green] alpha_green_pos2.png wrong=0 occ=23 lowConf=1 avg=0.140 max=1.192 cls=6ms boardErr=(-3.1,0.0,0.5)
+[alpha_green] alpha_green_pos3.png wrong=1 occ=26 lowConf=25 avg=1.199 max=1.883 cls=6ms boardErr=(2.8,2.8,-0.9)  INVALID:Found 2 white king(s) and 1 black king(s)
+    diffs: f6:Q->K
+[alpha_green] alpha_green_pos4.png wrong=1 occ=16 lowConf=12 avg=1.339 max=2.555 cls=5ms boardErr=(1.1,-1.3,-2.4)  INVALID:Found 1 white king(s) and 0 black king(s)
+    diffs: e5:k->B
+[alpha_green] alpha_green_pos5.png wrong=0 occ=29 lowConf=0 avg=0.186 max=0.493 cls=7ms boardErr=(-1.6,2.2,-1.1)
+[alpha_green] alpha_green_pos6.png wrong=0 occ=28 lowConf=0 avg=0.090 max=0.373 cls=7ms boardErr=(-3.1,0.0,0.5)
+[alpha_green] alpha_green_pos7.png wrong=0 occ=26 lowConf=1 avg=0.259 max=0.766 cls=6ms boardErr=(-1.1,3.2,-2.4)
+[alpha_green] alpha_green_pos8.png wrong=0 occ=25 lowConf=4 avg=0.368 max=1.518 cls=6ms boardErr=(-2.3,-0.4,1.8)
+[alpha_green] alpha_green_pos9.png wrong=0 occ=31 lowConf=0 avg=0.061 max=0.155 cls=7ms boardErr=(-2.0,1.7,-1.0)
+[uscf_gray] uscf_gray_pos0.png wrong=5 occ=27 lowConf=20 avg=1.175 max=2.068 cls=7ms boardErr=(1.5,1.5,1.8)  INVALID:Too many pawns
+    diffs: h5:P->p b3:P->p a2:P->p e2:P->p a1:R->Q
+[uscf_gray] uscf_gray_pos1.png wrong=7 occ=19 lowConf=12 avg=1.119 max=2.187 cls=5ms boardErr=(-3.0,4.1,-1.0)  INVALID:Found 0 white king(s) and 2 black king(s)
+    diffs: d5:P->p a4:P->p c3:P->R e2:P->p g2:P->p d1:K->k f1:B->b
+[uscf_gray] uscf_gray_pos2.png wrong=5 occ=23 lowConf=16 avg=1.211 max=2.090 cls=6ms boardErr=(-3.6,2.8,0.5)
+    diffs: g6:P->p b4:P->R e4:P->p f2:P->R f1:B->b
+[uscf_gray] uscf_gray_pos3.png wrong=1 occ=26 lowConf=15 avg=0.638 max=1.932 cls=7ms boardErr=(3.7,4.2,-8.4)  BOARD_OFF
+    diffs: f6:Q->N
+    FEN invalid: 2bqk2r/1pp1bp2/3ppN2/6p1/r6p/5P2/3PP1Pn/RNBK1BNR w k - 0 1 :: Your opponent's king is in check, so it is probably their turn. Wait for them to move, then tap ♞.
+[uscf_gray] uscf_gray_pos4.png wrong=5 occ=16 lowConf=12 avg=1.135 max=2.212 cls=5ms boardErr=(2.2,2.2,1.1)
+    diffs: c4:P->p e4:P->p b3:P->p a2:P->p a1:R->Q
+[uscf_gray] uscf_gray_pos5.png wrong=7 occ=29 lowConf=21 avg=1.447 max=2.182 cls=7ms boardErr=(5.4,5.0,-8.7)  BOARD_OFF  INVALID:Found 2 white king(s) and 0 black king(s)
+    diffs: e8:k->K a4:P->p g4:P->p d2:P->R f2:P->R h2:P->R a1:R->N
+[uscf_gray] uscf_gray_pos6.png wrong=6 occ=28 lowConf=20 avg=1.172 max=2.158 cls=7ms boardErr=(1.8,2.0,2.0)  INVALID:Too many pawns
+    diffs: c4:P->p f3:P->p a2:P->p d2:P->R e2:P->p a1:R->Q
+[uscf_gray] uscf_gray_pos7.png wrong=7 occ=26 lowConf=14 avg=1.041 max=2.119 cls=7ms boardErr=(-3.1,4.4,-0.3)  INVALID:Too many pawns
+    diffs: a4:P->p d4:P->B g4:P->p a2:P->p e2:P->p h2:P->B f1:B->b
+[uscf_gray] uscf_gray_pos8.png wrong=3 occ=25 lowConf=18 avg=1.185 max=2.144 cls=6ms boardErr=(2.0,2.0,1.8)  INVALID:Too many pawns
+    diffs: c6:P->p b3:P->p e2:P->p
+[uscf_gray] uscf_gray_pos9.png wrong=5 occ=31 lowConf=17 avg=1.054 max=2.203 cls=8ms boardErr=(3.6,4.2,-1.0)  INVALID:Too many pawns
+    diffs: c4:P->p d4:P->R e3:P->R a2:P->p b2:P->R
+SUMMARY images perfect 38/60, squares wrong 76/3840 (98.02%), invalidFens=1, avgBootstrap=32ms, avgClassify=6ms
